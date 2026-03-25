@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0a0a0a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* PARTICLES */
+#tsparticles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* GOLD COLORS */
+:root{
+    --gold:#d4af37;
+    --dark:#0a0a0a;
+}
+
+/* GLASSMORPHISM */
+.glass{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:90%;
+    top:20px;
+    left:5%;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--gold);
+}
+
+.logo{
+    font-weight:700;
+}
+
+.logo span{
+    color:var(--gold);
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    padding:60px;
+}
+
+.hero span{
+    color:var(--gold);
+}
+
+.typing{
+    margin:15px 0;
+    color:var(--gold);
+    font-weight:600;
+}
+
+/* GOLD BUTTON */
+.gold-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:linear-gradient(45deg,var(--gold),#f7e27c);
+    color:black;
+    font-weight:600;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.gold-btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px var(--gold);
+}
+
+/* SECTIONS */
+.section{
+    padding:120px 8%;
+    text-align:center;
+}
+
+.section-box{
+    padding:50px;
+}
+
+.gold-title{
+    color:var(--gold);
+    margin-bottom:50px;
+}
+
+/* WORK GRID */
+.work-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+    transform-style:preserve-3d;
+    transition:transform 0.2s;
+}
+
+.card img{
+    width:100%;
+    display:block;
+    border-radius:20px;
+}
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    padding:20px;
+    transform:translateY(100%);
+    transition:0.4s;
+}
+
+.card:hover .overlay{
+    transform:translateY(0);
+}
